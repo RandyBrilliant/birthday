@@ -1,0 +1,12 @@
+{
+  "name": "happy-birthday-page",
+  "version": "1.0.0",
+  "description": "A fun, animated, pink-themed 3D birthday page you can deploy to Vercel.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+

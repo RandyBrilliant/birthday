@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Happy Birthday, My Love 🎂</title>
+    <meta
+      name="description"
+      content="A fun, animated, 3D birthday surprise page made with love."
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bg-gradient"></div>
+    <div class="bg-orbit bg-orbit-1"></div>
+    <div class="bg-orbit bg-orbit-2"></div>
+    <div class="bg-orbit bg-orbit-3"></div>
+
+    <main class="page">
+      <header class="hero reveal" style="--reveal-delay: 0s">
+        <div class="hero-text">
+          <p class="hero-overline">For you, my love</p>
+          <h1 class="hero-title">
+            Happy Birthday,
+            <span class="hero-name" contenteditable="true">Grace Kayleen Tantony</span>
+          </h1>
+          <p class="hero-subtitle">
+            Today is all about you. I built this little universe to celebrate
+            how magical you are to me.
+          </p>
+
+          <div class="hero-actions">
+            <button id="start-surprise" class="btn-primary">
+              Start your birthday magic
+            </button>
+            <button id="mute-toggle" class="btn-ghost" aria-pressed="false">
+              Play song
+            </button>
+          </div>
+
+        </div>
+
+        <div class="hero-visual">
+          <div id="three-container" class="three-container" aria-hidden="true">
+            <!-- Three.js canvas injected here -->
+          </div>
+        </div>
+      </header>
+
+      <section class="message-section">
+        <div class="card love-letter reveal" style="--reveal-delay: 0.1s">
+          <h2 class="section-title">A letter for you...</h2>
+          <p>
+            On this day, the world got a little brighter, a little softer, and
+            a lot more magical — because <span class="accent">you</span> came
+            into it.
+          </p>
+          <p>
+            Thank you for your kindness, your laugh, your warm hugs, and the
+            way you make even ordinary moments feel like
+            <span class="accent">my favorite memories</span>.
+          </p>
+          <p>
+            I love the way your eyes light up when you talk about the things
+            you’re passionate about, and the way your smile somehow makes
+            everything feel okay again.
+          </p>
+          <p>
+            Thankyou for reassuring that love can feel like home, and makes me believe in love more than ever.
+          </p>
+          <p>
+            I don’t say it enough, but
+            <span class="accent">you mean the world to me</span>. I’m grateful
+            for your love, your patience, and your heart — and I promise I’ll
+            keep doing my best to deserve you, because you deserve all the love that you can get and more, every single day.
+          </p>
+          <p class="closing">
+            Happy birthday. Today I’m celebrating
+            <span class="accent">your 1st Birthday</span> — your heart, your dreams, your
+            future — and I’m so excited I get to be by your side through all of
+            it. 💗
+          </p>
+          <p class="signature">
+            With all of my love,<br />
+            <span contenteditable="true" class="signature-name">Randy</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="highlights-section">
+        <div class="card highlights-card reveal" style="--reveal-delay: 0.18s">
+          <h2 class="section-title">Little reasons I adore you</h2>
+          <div class="highlights-grid">
+            <div class="highlight-pill">
+              <span class="icon">✨</span>
+              The way you make any room feel warmer just by being in it
+            </div>
+            <div class="highlight-pill">
+              <span class="icon">🎀</span>
+              Your soft heart, even when the world doesn’t deserve it
+            </div>
+            <div class="highlight-pill">
+              <span class="icon">😂</span>
+              Your laugh, which is my favorite sound on this planet
+            </div>
+            <div class="highlight-pill">
+              <span class="icon">🌙</span>
+              Your late-night thoughts about life, dreams, and everything in
+              between
+            </div>
+            <div class="highlight-pill">
+              <span class="icon">🤝</span>
+              The way you stand by me, even on my messy days
+            </div>
+            <div class="highlight-pill">
+              <span class="icon">💗</span>
+              Simply… you. Exactly as you are.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="timeline-section">
+        <div class="card timeline-card reveal" style="--reveal-delay: 0.24s">
+          <h2 class="section-title">Our little story so far</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div class="content">
+                <h3>The day we met</h3>
+                <p>
+                  From our first encounter at Marketing Office. I didn’t know it then, but that day my life quietly shifted
+                  in the best possible way. And the first time you shouted my name at the hall.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div class="content">
+                <h3>All the small moments</h3>
+                <p>
+                  The random jokes, late-night talks, and inside
+                  jokes — the little things that became everything.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div class="content">
+                <h3>Right now</h3>
+                <p>
+                  Me, sitting here, making this page, smiling because I get to
+                  be with you and spend my time with you.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="dot dot-glow"></div>
+              <div class="content">
+                <h3>Everything ahead</h3>
+                <p>
+                  All the adventures, all the quiet Sundays, all the birthdays
+                  still to come — I hope I get to share them all with you.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-section">
+        <div class="card final-card reveal" style="--reveal-delay: 0.32s">
+          <h2 class="section-title">Make a wish ✨</h2>
+          <p>
+            Close your eyes for a moment, take a deep breath, and make a wish
+            for this next year of your life.
+          </p>
+          <p>
+            While you’re wishing for the most beautiful things, know that I’m
+            here, quietly wishing for all of that and more for you — and
+            cheering you on every step of the way.
+          </p>
+          <button id="wish-button" class="btn-glow">
+            Blow out the candles 🎂
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <audio
+      id="bg-music"
+      src="./birthday-song.mp3"
+      preload="auto"
+      loop
+    ></audio>
+
+    <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+    <div id="candle-overlay" class="candle-overlay" aria-hidden="true">
+      <div class="candle-overlay-backdrop"></div>
+      <div class="candle-scene">
+        <div class="candle-message">
+          Close your eyes, take a deep breath… and blow the candles out with a wish only you know. ✨
+        </div>
+        <div class="cake">
+          <div class="cake-top">
+            <div class="candle">
+              <div class="candle-body"></div>
+              <div class="candle-flame">
+                <div class="flame-inner"></div>
+              </div>
+              <div class="candle-smoke"></div>
+            </div>
+            <div class="candle">
+              <div class="candle-body"></div>
+              <div class="candle-flame">
+                <div class="flame-inner"></div>
+              </div>
+              <div class="candle-smoke"></div>
+            </div>
+            <div class="candle">
+              <div class="candle-body"></div>
+              <div class="candle-flame">
+                <div class="flame-inner"></div>
+              </div>
+              <div class="candle-smoke"></div>
+            </div>
+          </div>
+          <div class="cake-body"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <div class="candle-note">
+          Your wish is safe with me. I’m already secretly wishing for it to come true for you. 💗
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
